@@ -29,12 +29,12 @@ CACHEABLE = [
     "koji su top kupci po prometu 2025",
     "objasni sta je false success kod agenata",
     "kako se kontira ulaz robe",
-    "koja je razlika izmedju vp2026 i mp2026",
+    "koja je razlika izmedju erp_prod i erp_shop",
     "kako radi evidence gate",
     "sta je merkletree u dokazima",
     "kako se pravi ponuda za kupca",
     "objasni pdv obrazac",
-    "koje kolone ima tabela kupdob",
+    "koje kolone ima tabela customers",
 ]
 
 # Queries the cache MUST NOT answer (fresh / price / state-changing).
