@@ -6,7 +6,7 @@ gama_pretriage.py — GAMA OS PRE-TRIAGE sloj (Rust, ~206 us) PRIJE skupog LLM p
 Cilj: ustedi API trosak i latenciju na ocigledno-opasnim / nepovratnim zahtjevima,
 te daj hint za fastpath/swarm. NE zamjenjuje LLM — samo filtrira PRIJE njega.
 
-MJERENO (Vast, 20.09.2026.):
+MJERENO (GPU host, 20.09.2026.):
   Rust route()  single : ~206 us
   Rust route_batch()   : ~61 us/zadatak (16.294/s)
   LLM (deepseek)       : ~4.750.000 us  ->  pretriage = 0.004% vremena
