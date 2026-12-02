@@ -12,7 +12,7 @@ REAL_CORPUS_COLLISION = (
     "/tmp/multi/izvjestaj.pdf, (6) provjeri sa ls -l da sva 3 fajla "
     "postoje i navedi velicine.",
     "Napravi provjeru flote u /tmp/multi: (1) pozovi fleet who, "
-    "(2) pozovi hc who na kuca, (3) napravi screenshot dispecera, "
+    "(2) pozovi hc who na node-a, (3) napravi screenshot node-b, "
     "(4) napravi glasovnu poruku tts tekst flota provjerena u "
     "/tmp/multi/flota.mp3, (5) dohvati https://example.com, "
     "(6) zabiljezi kratku lekciju u memoriju (brain_write) o tome da je "
