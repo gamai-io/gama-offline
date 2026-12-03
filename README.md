@@ -79,8 +79,13 @@ Env: `ANSWER_CACHE_DB`, `ANSWER_CACHE_TTL`, `GAMACODE_HOME`, `GAMA_SKILLS_DIR`,
 `PRETRIAGE_V1`, `PRETRIAGE_RISK`.
 
 ## Tests
-`python3 -m unittest discover -s tests -v` (needs `pip install -r requirements.txt`:
-the risk gate imports the pinned `dsc`).
+```bash
+make install    # pip install -r requirements.txt — the pinned `dsc`
+make test       # python3 -m unittest discover -s tests -v
+```
+`dsc` is a hard import at module scope in `risk.py`, `cache.py` and `cbr.py`,
+so a fresh clone that skips `make install` fails at *collection*, not at
+assert. Install it first; nothing else is needed (both packages are stdlib-only).
 
 ## Evidence
 LUMI MI250X guard (pre-LLM): false_success 19.7% raw -> 0/1,000; 10k rerun (2026-11-04) 1/10,000 (FAIL) — earlier 0/10,000 not reproduced,
